@@ -1,0 +1,28 @@
+/* Everything is scoped to html.sbg-on so the popup toggle can switch it off */
+
+/* Shorts shelves on home / subscriptions / search */
+html.sbg-on ytd-reel-shelf-renderer,
+html.sbg-on ytd-rich-shelf-renderer[is-shorts],
+html.sbg-on ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.sbg-on ytd-rich-section-renderer:has(a[href^="/shorts/"]),
+
+/* Sidebar + collapsed mini sidebar entries */
+html.sbg-on ytd-guide-entry-renderer:has(a[href*="/shorts"]),
+html.sbg-on ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.sbg-on ytd-guide-entry-renderer[aria-label="Shorts"],
+html.sbg-on ytd-mini-guide-entry-renderer:has(a[href*="/shorts"]),
+html.sbg-on ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+
+/* Individual Shorts items in grids and lists */
+html.sbg-on ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html.sbg-on ytd-video-renderer:has(a[href^="/shorts/"]),
+html.sbg-on ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html.sbg-on ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html.sbg-on yt-lockup-view-model:has(a[href^="/shorts/"]),
+html.sbg-on ytm-shorts-lockup-view-model,
+html.sbg-on ytm-shorts-lockup-view-model-v2,
+
+/* Anything the script marks */
+html.sbg-on [data-sbg-hidden] {
+  display: none !important;
+}
